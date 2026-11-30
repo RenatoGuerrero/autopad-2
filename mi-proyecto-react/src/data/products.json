@@ -1,0 +1,2090 @@
+[
+  {
+    "id": 1,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PRESTOLITE",
+    "codigo": "8SC3009ZA",
+    "numero_oem": "300 1117",
+    "imagen": "https://i.ibb.co/k2K4jWW5/001-ALTERNADOR-PRESTOLITE.png"
+  },
+  {
+    "id": 2,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 4A",
+    "codigo": "ALT-01",
+    "numero_oem": "27060-16100",
+    "imagen": "https://i.ibb.co/Dgr1rSR2/002-ALTERNADOR-TOYOTA-4-A.png"
+  },
+  {
+    "id": 3,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 4E",
+    "codigo": "ALT-04",
+    "numero_oem": "27060-11170",
+    "imagen": "https://i.ibb.co/4nTg3Qyv/003-ALTERNADOR-TOYOTA-4-E.png"
+  },
+  {
+    "id": 4,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR BOSCH RECTO",
+    "codigo": "ALT-03",
+    "numero_oem": "0120484011",
+    "imagen": "https://i.ibb.co/QvV59SZD/004-ALTERNADOR-BOSCH-RECTO.png"
+  },
+  {
+    "id": 5,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO",
+    "codigo": "ALT-08",
+    "numero_oem": "6886493",
+    "imagen": "https://i.ibb.co/MyXpdZXn/005-ALTERNADOR-VOLVO.png"
+  },
+  {
+    "id": 6,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN DATSUN J15",
+    "codigo": "ALT-09",
+    "numero_oem": "27060-54410",
+    "imagen": "https://i.ibb.co/tpFgTpXj/006-ALTERNADOR-NISSAN-DATSUN-J15.png"
+  },
+  {
+    "id": 7,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MODERNO",
+    "codigo": "2871A308",
+    "numero_oem": "5902129155621",
+    "imagen": "https://i.ibb.co/Xrtbpk7g/007-ALTERNADOR-MODERNO.png"
+  },
+  {
+    "id": 8,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO WITH",
+    "codigo": "ALT-12",
+    "numero_oem": "141586",
+    "imagen": "https://i.ibb.co/3gMRZ8P/008-ALTERNADOR-VOLVO-WITH.png"
+  },
+  {
+    "id": 9,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR H1-H100",
+    "codigo": "BTA2862",
+    "numero_oem": "37300-4271",
+    "imagen": "https://i.ibb.co/f3DmVTW/009-ALTERNADOR-H1-H100.png"
+  },
+  {
+    "id": 10,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MITSUBISHI L200",
+    "codigo": "ALT-14",
+    "numero_oem": "5901259489705",
+    "imagen": "https://i.ibb.co/35Hx3Q5T/010-ALTERNADOR-MITSUBISHI-L200.png"
+  },
+  {
+    "id": 11,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHEVROLET CRUZE",
+    "codigo": "ALT-15",
+    "numero_oem": "1202235",
+    "imagen": "https://i.ibb.co/0yjLfgvk/011-ALTERNADOR-CHEVROLET-CRUZE.png"
+  },
+  {
+    "id": 12,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MIT FUSO V/GRANDE",
+    "codigo": "ALT-16",
+    "numero_oem": "37300-41701",
+    "imagen": "https://i.ibb.co/2xrMfdR/012-ALTERNADOR-MIT-FUSO-V-GRANDE.png"
+  },
+  {
+    "id": 13,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR 2KD ECO",
+    "codigo": "ALT-17",
+    "numero_oem": "5902129118435",
+    "imagen": "https://i.ibb.co/jvYyPQ9w/013-ALTERNADOR-2-KD-ECO.png"
+  },
+  {
+    "id": 14,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR RENAULT LOGAN",
+    "codigo": "BTA3130",
+    "numero_oem": "TG9B053",
+    "imagen": "https://i.ibb.co/hnW9gRb/014-ALTERNADOR-RENAULT-LOGAN.png"
+  },
+  {
+    "id": 15,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR 1GD DENSO",
+    "codigo": "ALT-19",
+    "numero_oem": "27060-0L110",
+    "imagen": "https://i.ibb.co/LzHhyPm4/015-ALTERNADOR-1-GD-DENSO.png"
+  },
+  {
+    "id": 16,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR LUCAS MOD",
+    "codigo": "ALT-20",
+    "numero_oem": "3832557",
+    "imagen": "https://i.ibb.co/v6P9FPwM/016-ALTERNADOR-LUCAS-MOD.png"
+  },
+  {
+    "id": 17,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DAEWOO RACER",
+    "codigo": "ALT-24",
+    "numero_oem": "96252547",
+    "imagen": "https://i.ibb.co/nqJVywLm/017-ALTERNADOR-DAEWOO-RACER.png"
+  },
+  {
+    "id": 18,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MIT 4D34",
+    "codigo": "BTA5063",
+    "numero_oem": "A3TN5188",
+    "imagen": "https://i.ibb.co/bM0vjryH/018-ALTERNADOR-MIT-4-D34.png"
+  },
+  {
+    "id": 19,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN TD27",
+    "codigo": "ALT-26",
+    "numero_oem": "LR170407B",
+    "imagen": "https://i.ibb.co/bMDtzhdv/019-ALTERNADOR-NISSAN-TD27.png"
+  },
+  {
+    "id": 20,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO N7/N10/N12",
+    "codigo": "ALT-28",
+    "numero_oem": "1505107",
+    "imagen": "https://i.ibb.co/XfjZYykT/020-ALTERNADOR-VOLVO-N7-N10-N12.png"
+  },
+  {
+    "id": 21,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HAICE 5L",
+    "codigo": "BTA6140",
+    "numero_oem": "27040-54670",
+    "imagen": "https://i.ibb.co/vxsYwYcN/021-ALTERNADOR-HAICE-5-L.png"
+  },
+  {
+    "id": 22,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 2C SIN/V",
+    "codigo": "ALT-30",
+    "numero_oem": "27060-64150",
+    "imagen": "https://i.ibb.co/SDhsbLfq/022-ALTERNADOR-TOYOTA-2-C-SIN-V.png"
+  },
+  {
+    "id": 23,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR SONATA 3S",
+    "codigo": "ALT-31",
+    "numero_oem": "37300-38400",
+    "imagen": "https://i.ibb.co/DDJg0Bdx/023-ALTERNADOR-SONATA-3-S.png"
+  },
+  {
+    "id": 24,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR ACCENT MOD",
+    "codigo": "ALT-32",
+    "numero_oem": "37300-2B300",
+    "imagen": "https://i.ibb.co/rR3bQLX1/024-ALTERNADOR-ACCENT-MOD.png"
+  },
+  {
+    "id": 25,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN QG15",
+    "codigo": "ALT-35",
+    "numero_oem": "23100-50K10",
+    "imagen": "https://i.ibb.co/8g0BJSFd/027-ALTERNADOR-NISSAN-QG15.png"
+  },
+  {
+    "id": 26,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR ISUZU FOTON 4JB1",
+    "codigo": "ALT-33",
+    "numero_oem": "LR225-408C",
+    "imagen": "https://i.ibb.co/cK1WgQ9p/025-ALTERNADOR-ISUZU-FOTON-4-JB1.png"
+  },
+  {
+    "id": 27,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI EXCEL",
+    "codigo": "ALT-34",
+    "numero_oem": "37300-24510",
+    "imagen": "https://i.ibb.co/BKgdYNjR/026-ALTERNADOR-HYUNDAI-EXCEL.png"
+  },
+  {
+    "id": 28,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 2C C/VACIO",
+    "codigo": "ALT-126",
+    "numero_oem": "27060-64150",
+    "imagen": "https://i.ibb.co/9HGczXg0/028-ALTERNADOR-TOYOTA-2-C-C-VACIO.png"
+  },
+  {
+    "id": 29,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MIT CANTER",
+    "codigo": "ALT-37",
+    "numero_oem": "ME017550",
+    "imagen": "https://i.ibb.co/5WtKRd3C/029-ALTERNADOR-MIT-CANTER.png"
+  },
+  {
+    "id": 30,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 3ZZ",
+    "codigo": "ALT-39",
+    "numero_oem": "27060-0D120",
+    "imagen": "https://i.ibb.co/VWwzK2K5/030-ALTERNADOR-TOYOTA-3-ZZ.png"
+  },
+  {
+    "id": 31,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA RAV 4",
+    "codigo": "ALT-43",
+    "numero_oem": "27060-28260",
+    "imagen": "https://i.ibb.co/SpHvNyT/033-ALTERNADOR-TOYOTA-RAV-4.png"
+  },
+  {
+    "id": 32,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN NAVARA",
+    "codigo": "BTA5209",
+    "numero_oem": "23100EB71A",
+    "imagen": "https://i.ibb.co/Vp580vTT/031-ALTERNADOR-NISSAN-NAVARA.png"
+  },
+  {
+    "id": 33,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PERKINS ANTIGUO 3H",
+    "codigo": "ALT-41",
+    "numero_oem": "NAB900",
+    "imagen": "https://i.ibb.co/279VtRcM/032-ALTERNADOR-PERKINS-ANTIGUO-3-H.png"
+  },
+  {
+    "id": 34,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 2L",
+    "codigo": "ALT-44",
+    "numero_oem": "27040-54121",
+    "imagen": "https://i.ibb.co/GvSQMZyP/034-ALTERNADOR-TOYOTA-2-L.png"
+  },
+  {
+    "id": 35,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLKSWAGEN",
+    "codigo": "ALT-46",
+    "numero_oem": "SG9B013",
+    "imagen": "https://i.ibb.co/fG1gf6b4/036-ALTERNADOR-VOLKSWAGEN.png"
+  },
+  {
+    "id": 36,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR SUZUKI GRAND NOMADE",
+    "codigo": "ALT-45",
+    "numero_oem": "3140071L00",
+    "imagen": "https://i.ibb.co/HLSpBZQ4/035-ALTERNADOR-SUZUKI-GRAND-NOMADE.png"
+  },
+  {
+    "id": 37,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN GA15",
+    "codigo": "ALT-100",
+    "numero_oem": "23100-4M505",
+    "imagen": "https://i.ibb.co/G4FPqS1N/039-ALTERNADOR-NISSAN-GA15.png"
+  },
+  {
+    "id": 38,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO FH",
+    "codigo": "JFZ2815E",
+    "numero_oem": "0124 555 017",
+    "imagen": "https://i.ibb.co/hFBkxL8r/037-ALTERNADOR-VOLVO-FH.png"
+  },
+  {
+    "id": 39,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN H20",
+    "codigo": "ALT-49",
+    "numero_oem": "23100-50K10",
+    "imagen": "https://i.ibb.co/3mKzPJR0/038-ALTERNADOR-NISSAN-H20.png"
+  },
+  {
+    "id": 40,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DELCO 22SI",
+    "codigo": "ALT-57",
+    "numero_oem": "1117897",
+    "imagen": "https://i.ibb.co/0RxFkKKy/040-ALTERNADOR-DELCO-22-SI.png"
+  },
+  {
+    "id": 41,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI ELANTRA",
+    "codigo": "ALT-59",
+    "numero_oem": "37300-2B101",
+    "imagen": "https://i.ibb.co/zTHtc4HJ/042-ALTERNADOR-HYUNDAI-ELANTRA.png"
+  },
+  {
+    "id": 42,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DELCO 22SI",
+    "codigo": "ALT-58",
+    "numero_oem": "1117944",
+    "imagen": "https://i.ibb.co/1fmB3WGk/041-ALTERNADOR-DELCO-22-SI.png"
+  },
+  {
+    "id": 43,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHEVROLET N300",
+    "codigo": "ALT-68",
+    "numero_oem": "96843503",
+    "imagen": "https://i.ibb.co/sdz6vknt/045-ALTERNADOR-CHEVROLET-N300.png"
+  },
+  {
+    "id": 44,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI TUCSON",
+    "codigo": "ALT-65",
+    "numero_oem": "37300-2G150",
+    "imagen": "https://i.ibb.co/fYqY7QxJ/043-ALTERNADOR-HYUNDAI-TUCSON.png"
+  },
+  {
+    "id": 45,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA PROBOX 4S",
+    "codigo": "ALT-67",
+    "numero_oem": "27060-21020",
+    "imagen": "https://i.ibb.co/C3xyhv6x/044-ALTERNADOR-TOYOTA-PROBOX-4-S.png"
+  },
+  {
+    "id": 46,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA IZQ C/OVA",
+    "codigo": "ALT-71",
+    "numero_oem": "27060-16170",
+    "imagen": "https://i.ibb.co/YBY0M62s/046-ALTERNADOR-TOYOTA-IZQ-C-OVA.png"
+  },
+  {
+    "id": 47,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA SORENTO",
+    "codigo": "ALT-73",
+    "numero_oem": "37300-4A001",
+    "imagen": "https://i.ibb.co/S1b2vPK/048-ALTERNADOR-KIA-SORENTO.png"
+  },
+  {
+    "id": 48,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 3Y/4Y",
+    "codigo": "ALT-72",
+    "numero_oem": "1117944",
+    "imagen": "https://i.ibb.co/Pv0XBj51/047-ALTERNADOR-TOYOTA-3-Y-4-Y.png"
+  },
+  {
+    "id": 49,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DAEWOO TICO",
+    "codigo": "ALT-76",
+    "numero_oem": "31410A",
+    "imagen": "https://i.ibb.co/XrXwkTk0/050-ALTERNADOR-DAEWOO-TICO.png"
+  },
+  {
+    "id": 50,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 4A/5A",
+    "codigo": "ALT-75",
+    "numero_oem": "27060-15140",
+    "imagen": "https://i.ibb.co/WNdsHLt0/049-ALTERNADOR-TOYOTA-4-A-5-A.png"
+  },
+  {
+    "id": 51,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHEVROLET AVEO",
+    "codigo": "ALT-80",
+    "numero_oem": "96540541",
+    "imagen": "https://i.ibb.co/HjWG4rM/051-ALTERNADOR-CHEVROLET-AVEO.png"
+  },
+  {
+    "id": 52,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DAEWOO MAGNUS",
+    "codigo": "ALT-82",
+    "numero_oem": "96206871",
+    "imagen": "https://i.ibb.co/CSHrS48/053-ALTERNADOR-DAEWOO-MAGNUS.png"
+  },
+  {
+    "id": 53,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CAPTIVA 2S",
+    "codigo": "ALT-81",
+    "numero_oem": "TG12C065",
+    "imagen": "https://i.ibb.co/gMyw8jtj/052-ALTERNADOR-CAPTIVA-2-S.png"
+  },
+  {
+    "id": 54,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA RECTO",
+    "codigo": "ALT-89",
+    "numero_oem": "27060-75150",
+    "imagen": "https://i.ibb.co/rfpb309x/056-ALTERNADOR-TOYOTA-RECTO.png"
+  },
+  {
+    "id": 55,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 2KD ORG",
+    "codigo": "ALT-85",
+    "numero_oem": "27060-0L020",
+    "imagen": "https://i.ibb.co/93W5yBZ0/054-ALTERNADOR-TOYOTA-2-KD-ORG.png"
+  },
+  {
+    "id": 56,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KUBOTA C/CHICO",
+    "codigo": "ALT-86",
+    "numero_oem": "1667864012",
+    "imagen": "https://i.ibb.co/fVWtDTgx/055-ALTERNADOR-KUBOTA-C-CHICO.png"
+  },
+  {
+    "id": 57,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHEVROLET SAIL",
+    "codigo": "ALT-90",
+    "numero_oem": "9070278",
+    "imagen": "https://i.ibb.co/rKVJN5hK/057-ALTERNADOR-CHEVROLET-SAIL.png"
+  },
+  {
+    "id": 58,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DELCO 24SI",
+    "codigo": "ALT-93",
+    "numero_oem": "8600017",
+    "imagen": "https://i.ibb.co/PvsDGhRz/059-ALTERNADOR-DELCO-24-SI.png"
+  },
+  {
+    "id": 59,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 18R",
+    "codigo": "ALT-222",
+    "numero_oem": "27020-60072",
+    "imagen": "https://i.ibb.co/fdVcXYgS/058-ALTERNADOR-TOYOTA-18-R.png"
+  },
+  {
+    "id": 60,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA RIO 3S",
+    "codigo": "ALT-99",
+    "numero_oem": "37300-2B300",
+    "imagen": "https://i.ibb.co/ymh8VHDV/061-ALTERNADOR-KIA-RIO-3-S.png"
+  },
+  {
+    "id": 61,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI GRAND I10",
+    "codigo": "ALT-95",
+    "numero_oem": "37300-02600",
+    "imagen": null
+  },
+  {
+    "id": 62,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR SUZUKI APV",
+    "codigo": "ALT-98",
+    "numero_oem": "31400-80J0",
+    "imagen": "https://i.ibb.co/xts0QpRC/060-ALTERNADOR-SUZUKI-APV.png"
+  },
+  {
+    "id": 63,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN NP300",
+    "codigo": "F00BL06X4",
+    "numero_oem": "F000BL06X4",
+    "imagen": "https://i.ibb.co/5ffT62J/062-ALTERNADOR-NISSAN-NP300.png"
+  },
+  {
+    "id": 64,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PROBOX 3S",
+    "codigo": "ALT-93",
+    "numero_oem": "27060-21020",
+    "imagen": "https://i.ibb.co/HDH6CC0t/064-ALTERNADOR-PROBOX-3-S.png"
+  },
+  {
+    "id": 65,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN XTRAIL",
+    "codigo": "ALT-102",
+    "numero_oem": null,
+    "imagen": "https://i.ibb.co/whWT17R5/063-ALTERNADOR-NISSAN-XTRAIL.png"
+  },
+  {
+    "id": 66,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR 1GD SIS BOSCH",
+    "codigo": "BTA0772",
+    "numero_oem": "27060-0L150",
+    "imagen": "https://i.ibb.co/5h0ByRy9/067-ALTERNADOR-1-GD-SIS-BOSCH.png"
+  },
+  {
+    "id": 67,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO BASE LARGA",
+    "codigo": "ALT-115",
+    "numero_oem": "9120080184",
+    "imagen": "https://i.ibb.co/YB16H7JD/065-ALTERNADOR-VOLVO-BASE-LARGA.png"
+  },
+  {
+    "id": 68,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DELCO 28SI",
+    "codigo": "ALT-120",
+    "numero_oem": "8600017",
+    "imagen": "https://i.ibb.co/fYZSgPPN/066-ALTERNADOR-DELCO-28-SI.png"
+  },
+  {
+    "id": 69,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HINO 500 J08C",
+    "codigo": "JFWZ2460J08C",
+    "numero_oem": "27040-2481",
+    "imagen": "https://i.ibb.co/FLPLPYVg/069-ALTERNADOR-HINO-500-J08-C.png"
+  },
+  {
+    "id": 70,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PERKINS MODERNO",
+    "codigo": "ALT-124",
+    "numero_oem": "3832557",
+    "imagen": "https://i.ibb.co/7x2vDhF8/068-ALTERNADOR-PERKINS-MODERNO.png"
+  },
+  {
+    "id": 71,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN TIIDA",
+    "codigo": "ALT-130",
+    "numero_oem": "A2TG0881",
+    "imagen": "https://i.ibb.co/d3Qk0Lx/072-ALTERNADOR-NISSAN-TIIDA.png"
+  },
+  {
+    "id": 72,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHERY QQ",
+    "codigo": "ALT-128",
+    "numero_oem": "S11-370111BA",
+    "imagen": "https://i.ibb.co/dwnT3TNj/070-ALTERNADOR-CHERY-QQ.png"
+  },
+  {
+    "id": 73,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHERY TIIGO",
+    "codigo": "ALT-129",
+    "numero_oem": "3701110BB",
+    "imagen": "https://i.ibb.co/7JhbqKDp/071-ALTERNADOR-CHERY-TIIGO.png"
+  },
+  {
+    "id": 74,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN SR18/SR20",
+    "codigo": "ALT-131",
+    "numero_oem": "23100-2J010",
+    "imagen": "https://i.ibb.co/yBqcWFz2/073-ALTERNADOR-NISSAN-SR18-SR20.png"
+  },
+  {
+    "id": 75,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DFSK VAN 3S",
+    "codigo": "ALT-133",
+    "numero_oem": "178-08",
+    "imagen": "https://i.ibb.co/XxrNVGQX/075-ALTERNADOR-DFSK-VAN-3-S.png"
+  },
+  {
+    "id": 76,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NISSAN TD27 SIN VACIO",
+    "codigo": "ALT-132",
+    "numero_oem": "231002J600",
+    "imagen": "https://i.ibb.co/Xx2nNk75/074-ALTERNADOR-NISSAN-TD27-SIN-VACIO.png"
+  },
+  {
+    "id": 77,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HONDA PAILOT",
+    "codigo": "ALT-136",
+    "numero_oem": "104210-1240",
+    "imagen": "https://i.ibb.co/5gnRCgL7/078-ALTERNADOR-HONDA-PAILOT.png"
+  },
+  {
+    "id": 78,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA PICANTO 3S",
+    "codigo": "ALT-134",
+    "numero_oem": "37300-04330",
+    "imagen": "https://i.ibb.co/MDSpF6g0/076-ALTERNADOR-KIA-PICANTO-3-S.png"
+  },
+  {
+    "id": 79,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA PICANTO 2S",
+    "codigo": "ALT-135",
+    "numero_oem": "37300-04335",
+    "imagen": "https://i.ibb.co/FLM3sNV1/077-ALTERNADOR-KIA-PICANTO-2-S.png"
+  },
+  {
+    "id": 80,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR FUSO SIN VACIO",
+    "codigo": "ALT-220",
+    "numero_oem": "A4TU3088",
+    "imagen": "https://i.ibb.co/sp8Zp2tm/079-ALTERNADOR-FUSO-SIN-VACIO.png"
+  },
+  {
+    "id": 81,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR DELCO 5SI",
+    "codigo": "ALT-233",
+    "numero_oem": "PG-8470",
+    "imagen": "https://i.ibb.co/N2XQdmJQ/081-ALTERNADOR-DELCO-5-SI.png"
+  },
+  {
+    "id": 82,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA ETIOS",
+    "codigo": "ALT-224",
+    "numero_oem": "27060-0Y280",
+    "imagen": "https://i.ibb.co/9d9gGCd/080-ALTERNADOR-TOYOTA-ETIOS.png"
+  },
+  {
+    "id": 83,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA GLA 3S",
+    "codigo": "ALT-245",
+    "numero_oem": "37300-04330",
+    "imagen": "https://i.ibb.co/DH098Gg0/084-ALTERNADOR-KIA-GLA-3-S.png"
+  },
+  {
+    "id": 84,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI PORTER",
+    "codigo": "ALT-240",
+    "numero_oem": "HX201",
+    "imagen": "https://i.ibb.co/4n1pdQ4V/083-ALTERNADOR-HYUNDAI-PORTER.png"
+  },
+  {
+    "id": 85,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR SUZUKI GRAND VITARA",
+    "codigo": "VRS-01",
+    "numero_oem": "31400-78K00",
+    "imagen": "https://i.ibb.co/tTf1pwrG/082-ALTERNADOR-SUZUKI-GRAND-VITARA.png"
+  },
+  {
+    "id": 86,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI SONATA 2S",
+    "codigo": "ALT-246",
+    "numero_oem": "37300-23600",
+    "imagen": "https://i.ibb.co/0pWxHmm3/085-ALTERNADOR-HYUNDAI-SONATA-2-S.png"
+  },
+  {
+    "id": 87,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CATERPILLAR ND",
+    "codigo": "ALT-239",
+    "numero_oem": "A6645S",
+    "imagen": "https://i.ibb.co/cS00tH4H/087-ALTERNADOR-CATERPILLAR-ND.png"
+  },
+  {
+    "id": 88,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PERKINS MOD",
+    "codigo": "ALT-248",
+    "numero_oem": "5902129206194",
+    "imagen": "https://i.ibb.co/qLx4DX0X/086-ALTERNADOR-PERKINS-MOD.png"
+  },
+  {
+    "id": 89,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLKSWAGEN GOL",
+    "codigo": "ALT-55",
+    "numero_oem": "13381",
+    "imagen": "https://i.ibb.co/chxQpdHP/089-ALTERNADOR-VOLKSWAGEN-GOL.png"
+  },
+  {
+    "id": 90,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CHANGAN 3S",
+    "codigo": "ALT-281",
+    "numero_oem": "0701010-H09",
+    "imagen": "https://i.ibb.co/R46jxKJZ/090-ALTERNADOR-CHANGAN-3-S.png"
+  },
+  {
+    "id": 91,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA 2KD SIS BOSCH.",
+    "codigo": "ALT-250",
+    "numero_oem": "27060-0L040",
+    "imagen": "https://i.ibb.co/q3C1Lytz/088-ALTERNADOR-TOYOTA-2-KD-SIS-BOSCH.png"
+  },
+  {
+    "id": 92,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR SCANIA SIS MIT",
+    "codigo": "ALT-283",
+    "numero_oem": "1888010",
+    "imagen": "https://i.ibb.co/W4F4ngHc/091-ALTERNADOR-SCANIA-SIS-MIT.png"
+  },
+  {
+    "id": 93,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR IVECO",
+    "codigo": "ALT-286",
+    "numero_oem": "20707050",
+    "imagen": "https://i.ibb.co/kgWkHNxj/093-ALTERNADOR-IVECO.png"
+  },
+  {
+    "id": 94,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR PERKINS MOD 5S",
+    "codigo": "ALT-285",
+    "numero_oem": "124655011",
+    "imagen": "https://i.ibb.co/vCDW4HF9/092-ALTERNADOR-PERKINS-MOD-5-S.png"
+  },
+  {
+    "id": 95,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HYUNDAI STAREX",
+    "codigo": "ALT-281",
+    "numero_oem": "0701010-H09",
+    "imagen": "https://i.ibb.co/Wpx97BnM/096-ALTERNADOR-HYUNDAI-STAREX.png"
+  },
+  {
+    "id": 96,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR ETIOS SIS VALEO",
+    "codigo": "1012117960",
+    "numero_oem": "1012117960",
+    "imagen": "https://i.ibb.co/sv9Q4DYs/094-ALTERNADOR-ETIOS-SIS-VALEO.png"
+  },
+  {
+    "id": 97,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR ELANTRA MODERNO",
+    "codigo": null,
+    "numero_oem": "37300-2E400",
+    "imagen": "https://i.ibb.co/208cmvNf/098-ALTERNADOR-ELANTRA-MODERNO.png"
+  },
+  {
+    "id": 98,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA CERATO MOD 3S",
+    "codigo": "237300-2B910",
+    "numero_oem": "237300-2B910",
+    "imagen": "https://i.ibb.co/TxD4RsLh/095-ALTERNADOR-KIA-CERATO-MOD-3-S.png"
+  },
+  {
+    "id": 99,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR HAVAL VOLEX 3S",
+    "codigo": "3701100A-EG01",
+    "numero_oem": "3701100A-EG01",
+    "imagen": "https://i.ibb.co/WvS8CPKN/097-ALTERNADOR-HAVAL-VOLEX-3-S.png"
+  },
+  {
+    "id": 100,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR NEW HOLLAND SR175",
+    "codigo": "BTA9332",
+    "numero_oem": "IA1454",
+    "imagen": null
+  },
+  {
+    "id": 101,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA YARIS 2S",
+    "codigo": "VRS-01",
+    "numero_oem": "104210-9670",
+    "imagen": "https://i.ibb.co/LdGdFjMx/101-ALTERNADOR-TOYOTA-YARIS-2-S.png"
+  },
+  {
+    "id": 102,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR RENAULT LOGAN",
+    "codigo": "ALT-18",
+    "numero_oem": "F000BL0418",
+    "imagen": "https://i.ibb.co/F4CKcW2c/099-ALTERNADOR-RENAULT-LOGAN.png"
+  },
+  {
+    "id": 103,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR TOYOTA COROLA 2S",
+    "codigo": "BTAT320",
+    "numero_oem": "27060-0T320",
+    "imagen": "https://i.ibb.co/CpCxqmrh/103-ALTERNADOR-TOYOTA-COROLA-2-S.png"
+  },
+  {
+    "id": 104,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR JCB 2CX PERKINS ISKRA",
+    "codigo": "BTA9344",
+    "numero_oem": "237300-2B910",
+    "imagen": "https://i.ibb.co/LXYtPGwm/100-ALTERNADOR-JCB-2-CX-PERKINS-ISKRA.png"
+  },
+  {
+    "id": 105,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR GM ONIX / PRISMA",
+    "codigo": "BTA1078",
+    "numero_oem": "37300-2E400",
+    "imagen": "https://i.ibb.co/Fbnkm11x/102-ALTERNADOR-GM-ONIX-PRISMA.png"
+  },
+  {
+    "id": 106,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR RENAULT MASTER",
+    "codigo": "BTA5332",
+    "numero_oem": "231001822R",
+    "imagen": "https://i.ibb.co/r2k1jLpr/106-ALTERNADOR-RENAULT-MASTER.png"
+  },
+  {
+    "id": 107,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VW AMAROK",
+    "codigo": "BTA3283",
+    "numero_oem": "TG14C011",
+    "imagen": "https://i.ibb.co/Qj3SDT5Z/104-ALTERNADOR-VW-AMAROK.png"
+  },
+  {
+    "id": 108,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR CUMMINS/JAC",
+    "codigo": "BTAT320",
+    "numero_oem": "4990783",
+    "imagen": "https://i.ibb.co/gFHs0j4B/109-ALTERNADOR-CUMMINS-JAC.png"
+  },
+  {
+    "id": 109,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR ISUZU NPR",
+    "codigo": "JFZ280-707",
+    "numero_oem": "1110-733C",
+    "imagen": "https://i.ibb.co/nXw6P4P/108-ALTERNADOR-ISUZU-NPR.png"
+  },
+  {
+    "id": 110,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR FIAT FREEMONT",
+    "codigo": "BTA5232",
+    "numero_oem": "A2TX0281",
+    "imagen": "https://i.ibb.co/pBrVHj31/105-ALTERNADOR-FIAT-FREEMONT.png"
+  },
+  {
+    "id": 111,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR VOLVO BASE ABIERTA",
+    "codigo": "JFZ28597",
+    "numero_oem": "JFZ28597",
+    "imagen": "https://i.ibb.co/zH52YZtg/107-ALTERNADOR-VOLVO-BASE-ABIERTA.png"
+  },
+  {
+    "id": 112,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR MIT ASX 4S",
+    "codigo": null,
+    "numero_oem": "1800A053",
+    "imagen": "https://i.ibb.co/4ZH7hXwf/112-ALTERNADOR-MIT-ASX-4-S.png"
+  },
+  {
+    "id": 113,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA SOLUTO/ACCENT",
+    "codigo": "BTA3515",
+    "numero_oem": "37300-03805",
+    "imagen": "https://i.ibb.co/ccNXB3qt/110-ALTERNADOR-KIA-SOLUTO-ACCENT.png"
+  },
+  {
+    "id": 114,
+    "categoria": "Alternador",
+    "nombre_producto": "ALTERNADOR KIA K2700",
+    "codigo": null,
+    "numero_oem": "373004Z300",
+    "imagen": "https://i.ibb.co/B5ZmFW37/111-ALTERNADOR-KIA-K2700.png"
+  },
+  {
+    "id": 115,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN FD6",
+    "codigo": "ST-06",
+    "numero_oem": "23300-Z5505",
+    "imagen": "https://i.ibb.co/wZCF8yg8/115-ARRANCADOR-NISSAN-FD6.png"
+  },
+  {
+    "id": 116,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MITSUBISHI CANTER",
+    "codigo": "ST-11",
+    "numero_oem": "36100-2G200",
+    "imagen": "https://i.ibb.co/hFdkvT6R/116-ARRANCADOR-MITSUBISHI-CANTER.png"
+  },
+  {
+    "id": 117,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PERKINS KUCAS ANTIGUO COP",
+    "codigo": "ST-01",
+    "numero_oem": "LRS00162",
+    "imagen": "https://i.ibb.co/gLM7qSVx/113-ARRANCADOR-PERKINS-KUCAS-ANTIGUO-COP.png"
+  },
+  {
+    "id": 118,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CUMMINS FOTON",
+    "codigo": "ST-02",
+    "numero_oem": "5268413",
+    "imagen": "https://i.ibb.co/cSm8c7zn/114-ARRANCADOR-CUMMINS-FOTON.png"
+  },
+  {
+    "id": 119,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 1GD DENSO",
+    "codigo": "ST-14",
+    "numero_oem": "28100-0L180",
+    "imagen": "https://i.ibb.co/V0Nkzj75/117-ARRANCADOR-TOYOTA-1-GD-DENSO.png"
+  },
+  {
+    "id": 120,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR ISUZU FOTON",
+    "codigo": "ST-15",
+    "numero_oem": "STR6012",
+    "imagen": "https://i.ibb.co/W4KgQjN5/118-ARRANCADOR-ISUZU-FOTON.png"
+  },
+  {
+    "id": 121,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN CD17",
+    "codigo": "ST-20",
+    "numero_oem": "23300-11M00",
+    "imagen": "https://i.ibb.co/hJdktR6p/121-ARRANCADOR-NISSAN-CD17.png"
+  },
+  {
+    "id": 122,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 2L",
+    "codigo": "ST-22",
+    "numero_oem": "28100-54070",
+    "imagen": "https://i.ibb.co/QF8Qh1Mb/122-ARRANCADOR-TOYOTA-2-L.png"
+  },
+  {
+    "id": 123,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN SUNNY",
+    "codigo": "ST-16",
+    "numero_oem": "23300-M8000",
+    "imagen": "https://i.ibb.co/xdF3ZQk/119-ARRANCADOR-NISSAN-SUNNY.png"
+  },
+  {
+    "id": 124,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI EXCEL",
+    "codigo": "ST-17",
+    "numero_oem": "36100-11140",
+    "imagen": "https://i.ibb.co/W4wShGFv/120-ARRANCADOR-HYUNDAI-EXCEL.png"
+  },
+  {
+    "id": 125,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR 2C/MEDIANO",
+    "codigo": "ST-23",
+    "numero_oem": "28100-64011",
+    "imagen": "https://i.ibb.co/zhYmSfPv/123-ARRANCADOR-2-C-MEDIANO.png"
+  },
+  {
+    "id": 126,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI HD65",
+    "codigo": "ST-24",
+    "numero_oem": "36100-41100",
+    "imagen": "https://i.ibb.co/qY9n3pnb/124-ARRANCADOR-HYUNDAI-HD65.png"
+  },
+  {
+    "id": 127,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 1GD BOSCH",
+    "codigo": "BTS0922",
+    "numero_oem": "28100-0L200",
+    "imagen": "https://i.ibb.co/bVZp68g/127-ARRANCADOR-TOYOTA-1-GD-BOSCH.png"
+  },
+  {
+    "id": 128,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR H1 MOD TAPA/B",
+    "codigo": "ST-30",
+    "numero_oem": "28100-54070",
+    "imagen": "https://i.ibb.co/4nNxQC83/128-ARRANCADOR-H1-MOD-TAPA-B.png"
+  },
+  {
+    "id": 129,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN TD27",
+    "codigo": "ST-27",
+    "numero_oem": "23300-0T600",
+    "imagen": "https://i.ibb.co/C366kqNG/125-ARRANCADOR-NISSAN-TD27.png"
+  },
+  {
+    "id": 130,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN H20",
+    "codigo": "ST-28",
+    "numero_oem": "23300-P5110",
+    "imagen": "https://i.ibb.co/HThv7sHf/126-ARRANCADOR-NISSAN-H20.png"
+  },
+  {
+    "id": 131,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 3ZZ",
+    "codigo": "ST-35",
+    "numero_oem": "36100-0D030",
+    "imagen": "https://i.ibb.co/4w8N5Df8/129-ARRANCADOR-TOYOTA-3-ZZ.png"
+  },
+  {
+    "id": 132,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DAEWOO RACER",
+    "codigo": "ST-37",
+    "numero_oem": "96208782M",
+    "imagen": "https://i.ibb.co/PzxV2pMC/130-ARRANCADOR-DAEWOO-RACER.png"
+  },
+  {
+    "id": 133,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VW ESCARABAJO",
+    "codigo": "ST-48",
+    "numero_oem": "16450",
+    "imagen": "https://i.ibb.co/r8S4YK4/133-ARRANCADOR-VW-ESCARABAJO.png"
+  },
+  {
+    "id": 134,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HINO 300 PRENSADO",
+    "codigo": "QDJ2608A",
+    "numero_oem": "28100-E0080",
+    "imagen": "https://i.ibb.co/zWSp7tMR/134-ARRANCADOR-HINO-300-PRENSADO.png"
+  },
+  {
+    "id": 135,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN Z20",
+    "codigo": "ST-39",
+    "numero_oem": "23300-W0412",
+    "imagen": "https://i.ibb.co/cBxsxQv/131-ARRANCADOR-NISSAN-Z20.png"
+  },
+  {
+    "id": 136,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI SONATA COP",
+    "codigo": "ST-41",
+    "numero_oem": "36100-21510",
+    "imagen": "https://i.ibb.co/3YQgS8FP/132-ARRANCADOR-HYUNDAI-SONATA-COP.png"
+  },
+  {
+    "id": 137,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PERKINS NIPPON DENSO",
+    "codigo": "BTS9166",
+    "numero_oem": "22800-1350",
+    "imagen": "https://i.ibb.co/rRf4nJXf/135-ARRANCADOR-PERKINS-NIPPON-DENSO.png"
+  },
+  {
+    "id": 138,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MITSUBISHI 4D34",
+    "codigo": "QDJ2433A",
+    "numero_oem": "18962",
+    "imagen": "https://i.ibb.co/7J1g81TG/136-ARRANCADOR-MITSUBISHI-4-D34.png"
+  },
+  {
+    "id": 139,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DONGFENG/DFK",
+    "codigo": "ST-51",
+    "numero_oem": "56353247",
+    "imagen": "https://i.ibb.co/bRNy27ch/139-ARRANCADOR-DONGFENG-DFK.png"
+  },
+  {
+    "id": 140,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET AVEO/CHEVI TAXI",
+    "codigo": "ST-52",
+    "numero_oem": "96208781",
+    "imagen": "https://i.ibb.co/QjmQPGH9/140-ARRANCADOR-CHEVROLET-AVEO-CHEVI-TAXI.png"
+  },
+  {
+    "id": 141,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA RAV4",
+    "codigo": "ST-49",
+    "numero_oem": "28100-74130",
+    "imagen": "https://i.ibb.co/62c5gyf/137-ARRANCADOR-TOYOTA-RAV4.png"
+  },
+  {
+    "id": 142,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI SONATA MOD PIL",
+    "codigo": "ST-226",
+    "numero_oem": "MD328235",
+    "imagen": "https://i.ibb.co/27345Qkv/138-ARRANCADOR-HYUNDAI-SONATA-MOD-PIL.png"
+  },
+  {
+    "id": 143,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA YARIS PROBOX",
+    "codigo": "ST-53",
+    "numero_oem": "28100-21020",
+    "imagen": "https://i.ibb.co/Fkr8Kv76/141-ARRANCADOR-TOYOTA-YARIS-PROBOX.png"
+  },
+  {
+    "id": 144,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MIT LANCER COP",
+    "codigo": "ST-54",
+    "numero_oem": "MS360368",
+    "imagen": "https://i.ibb.co/PZsFww4h/142-ARRANCADOR-MIT-LANCER-COP.png"
+  },
+  {
+    "id": 145,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHERY FULWIN",
+    "codigo": "ST-62",
+    "numero_oem": "A15-3708110CA",
+    "imagen": "https://i.ibb.co/Q7H4rFXF/145-ARRANCADOR-CHERY-FULWIN.png"
+  },
+  {
+    "id": 146,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DATSUN J15",
+    "codigo": "ST-64",
+    "numero_oem": "127-129",
+    "imagen": "https://i.ibb.co/5g84GrFN/146-ARRANCADOR-DATSUN-J15.png"
+  },
+  {
+    "id": 147,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HAFEI",
+    "codigo": "ST-55",
+    "numero_oem": "31339",
+    "imagen": "https://i.ibb.co/yc24GW3r/143-ARRANCADOR-HAFEI.png"
+  },
+  {
+    "id": 148,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR JEEP WRANGLER",
+    "codigo": "ST-60",
+    "numero_oem": "04801852AB",
+    "imagen": "https://i.ibb.co/1GqF1tHy/144-ARRANCADOR-JEEP-WRANGLER.png"
+  },
+  {
+    "id": 149,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 4E",
+    "codigo": "ST-65",
+    "numero_oem": "28100-11140",
+    "imagen": "https://i.ibb.co/gM8bzQ1G/147-ARRANCADOR-TOYOTA-4-E.png"
+  },
+  {
+    "id": 150,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 3Y",
+    "codigo": "ST-66",
+    "numero_oem": "28100-72010",
+    "imagen": "https://i.ibb.co/5XH2kT4z/148-ARRANCADOR-TOYOTA-3-Y.png"
+  },
+  {
+    "id": 151,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET N300",
+    "codigo": "ST-69",
+    "numero_oem": "GDY1117",
+    "imagen": "https://i.ibb.co/GQMpVFgs/151-ARRANCADOR-CHEVROLET-N300.png"
+  },
+  {
+    "id": 152,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN FIERA",
+    "codigo": "ST-70",
+    "numero_oem": "127-129",
+    "imagen": "https://i.ibb.co/S715xgNf/152-ARRANCADOR-NISSAN-FIERA.png"
+  },
+  {
+    "id": 153,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 22R",
+    "codigo": "ST-67",
+    "numero_oem": "28100-34080",
+    "imagen": "https://i.ibb.co/2YkTkCPh/149-ARRANCADOR-TOYOTA-22-R.png"
+  },
+  {
+    "id": 154,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 18R",
+    "codigo": "ST-68",
+    "numero_oem": "28100-37011",
+    "imagen": "https://i.ibb.co/DDLsQHf1/150-ARRANCADOR-TOYOTA-18-R.png"
+  },
+  {
+    "id": 155,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN TIIDA",
+    "codigo": "ST-75",
+    "numero_oem": "S114-901A",
+    "imagen": "https://i.ibb.co/8g6Ykq8y/153-ARRANCADOR-NISSAN-TIIDA.png"
+  },
+  {
+    "id": 156,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN K24 C/P",
+    "codigo": "ST-78",
+    "numero_oem": "23300-FU410",
+    "imagen": "https://i.ibb.co/Dm8V8zT/154-ARRANCADOR-NISSAN-K24-C-P.png"
+  },
+  {
+    "id": 157,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PEUGEOT 306/PIL",
+    "codigo": "ST-81",
+    "numero_oem": "GDY1117",
+    "imagen": "https://i.ibb.co/Tx5Z21Zk/157-ARRANCADOR-PEUGEOT-306-PIL.png"
+  },
+  {
+    "id": 158,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR RENAUL LOGAN",
+    "codigo": "ST-82",
+    "numero_oem": "8200049826",
+    "imagen": "https://i.ibb.co/nq0ZQKnY/158-ARRANCADOR-RENAUL-LOGAN.png"
+  },
+  {
+    "id": 159,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN K24 S/P",
+    "codigo": "ST-79",
+    "numero_oem": "23300-80G10",
+    "imagen": "https://i.ibb.co/HL6QkFW4/155-ARRANCADOR-NISSAN-K24-S-P.png"
+  },
+  {
+    "id": 160,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PEUGEOT 306/COP",
+    "codigo": "ST-80",
+    "numero_oem": "D6RA20",
+    "imagen": "https://i.ibb.co/YTKwbGMQ/156-ARRANCADOR-PEUGEOT-306-COP.png"
+  },
+  {
+    "id": 161,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET SAIL",
+    "codigo": "ST-83",
+    "numero_oem": "55353247",
+    "imagen": "https://i.ibb.co/TqHrk3Mb/159-ARRANCADOR-CHEVROLET-SAIL.png"
+  },
+  {
+    "id": 162,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VW MATROPOLITANO",
+    "codigo": "ST-84",
+    "numero_oem": "S0717S",
+    "imagen": "https://i.ibb.co/h0Y1Ctw/160-ARRANCADOR-VW-MATROPOLITANO.png"
+  },
+  {
+    "id": 163,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA RIO",
+    "codigo": "ST-59",
+    "numero_oem": "36100-2B100",
+    "imagen": "https://i.ibb.co/hRv8gkDx/163-ARRANCADOR-KIA-RIO.png"
+  },
+  {
+    "id": 164,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR JEEP GRAND CHEROKEE",
+    "codigo": "ST-65A",
+    "numero_oem": "M0T23271",
+    "imagen": "https://i.ibb.co/bjRNqhQg/164-ARRANCADOR-JEEP-GRAND-CHEROKEE.png"
+  },
+  {
+    "id": 165,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MAZDA FAMILIA 3H",
+    "codigo": "ST-99",
+    "numero_oem": "48468468",
+    "imagen": "https://i.ibb.co/R4P8zG4r/161-ARRANCADOR-MAZDA-FAMILIA-3-H.png"
+  },
+  {
+    "id": 166,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR FORD FOCUS",
+    "codigo": "ST-101",
+    "numero_oem": "115-89",
+    "imagen": "https://i.ibb.co/rGHjH5kH/162-ARRANCADOR-FORD-FOCUS.png"
+  },
+  {
+    "id": 167,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HONDA CRV",
+    "codigo": "ST-105",
+    "numero_oem": "31200-RAA-A61",
+    "imagen": "https://i.ibb.co/HpNBGTwj/165-ARRANCADOR-HONDA-CRV.png"
+  },
+  {
+    "id": 168,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA HILLUX 2KD BOSCH",
+    "codigo": "ST-107",
+    "numero_oem": "F004A94008",
+    "imagen": "https://i.ibb.co/8gGYMZg2/166-ARRANCADOR-TOYOTA-HILLUX-2-KD-BOSCH.png"
+  },
+  {
+    "id": 169,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI TUCSON /SANTA FE",
+    "codigo": "ST-110",
+    "numero_oem": "36100-2B100",
+    "imagen": "https://i.ibb.co/whCGBjvx/169-ARRANCADOR-HYUNDAI-TUCSON-SANTA-FE.png"
+  },
+  {
+    "id": 170,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 2E/ TERCEL",
+    "codigo": "ST-114",
+    "numero_oem": "28100-10030",
+    "imagen": "https://i.ibb.co/kspzX4bf/170-ARRANCADOR-TOYOTA-2-E-TERCEL.png"
+  },
+  {
+    "id": 171,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DAEWOO TICO",
+    "codigo": "ST-108",
+    "numero_oem": "36100-02500",
+    "imagen": "https://i.ibb.co/d45hWLVd/167-ARRANCADOR-DAEWOO-TICO.png"
+  },
+  {
+    "id": 172,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VOLKSWAGEN GOL/CROSS FOX",
+    "codigo": "ST-101",
+    "numero_oem": "0-001-121-016",
+    "imagen": "https://i.ibb.co/QjQhHnZq/168-ARRANCADOR-VOLKSWAGEN-GOL-CROSS-FOX.png"
+  },
+  {
+    "id": 173,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR BYD",
+    "codigo": "ST-116",
+    "numero_oem": "105-07",
+    "imagen": "https://i.ibb.co/k69MBJxk/171-ARRANCADOR-BYD.png"
+  },
+  {
+    "id": 174,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA K2700",
+    "codigo": "BTS9003",
+    "numero_oem": "OK60A18400",
+    "imagen": "https://i.ibb.co/ksx3JXQ3/172-ARRANCADOR-KIA-K2700.png"
+  },
+  {
+    "id": 175,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 2KD SIS/DENSO",
+    "codigo": "ST-123",
+    "numero_oem": "28100-0L120",
+    "imagen": "https://i.ibb.co/xKhgBG5B/175-ARRANCADOR-TOYOTA-2-KD-SIS-DENSO.png"
+  },
+  {
+    "id": 176,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN QG15",
+    "codigo": "ST-127",
+    "numero_oem": "23300-73Y00",
+    "imagen": "https://i.ibb.co/XZRYjb3D/176-ARRANCADOR-NISSAN-QG15.png"
+  },
+  {
+    "id": 177,
+    "categoria": "Arrancador",
+    "nombre_producto": "ALTERNADOR TOYOTA 3L",
+    "codigo": "ST-120",
+    "numero_oem": "28100-54380",
+    "imagen": "https://i.ibb.co/JFSPNg23/173-ALTERNADOR-TOYOTA-3-L.png"
+  },
+  {
+    "id": 178,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR SUZUKI SWIFT",
+    "codigo": "ST-121",
+    "numero_oem": "M0T36071",
+    "imagen": "https://i.ibb.co/9kF9pNxm/174-ARRANCADOR-SUZUKI-SWIFT.png"
+  },
+  {
+    "id": 179,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HILLUX 1GD VALEO",
+    "codigo": "ST-131",
+    "numero_oem": "105-07",
+    "imagen": "https://i.ibb.co/JjGm6txX/177-ARRANCADOR-HILLUX-1-GD-VALEO.png"
+  },
+  {
+    "id": 180,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN ZD30",
+    "codigo": "ST-132",
+    "numero_oem": "S13-527B",
+    "imagen": "https://i.ibb.co/G4qxSZH0/178-ARRANCADOR-NISSAN-ZD30.png"
+  },
+  {
+    "id": 181,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DAEWOO MAGNUS",
+    "codigo": "ST-140",
+    "numero_oem": "96208785",
+    "imagen": "https://i.ibb.co/Y7Wkzp8h/182-ARRANCADOR-DAEWOO-MAGNUS.png"
+  },
+  {
+    "id": 182,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DELCO MARINO",
+    "codigo": "ST-139",
+    "numero_oem": "12581603",
+    "imagen": "https://i.ibb.co/FbXf4v7b/181-ARRANCADOR-DELCO-MARINO.png"
+  },
+  {
+    "id": 183,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI H1 MODERNO",
+    "codigo": "ST-135",
+    "numero_oem": "36100-4A200",
+    "imagen": "https://i.ibb.co/bg8hhr89/179-ARRANCADOR-HYUNDAI-H1-MODERNO.png"
+  },
+  {
+    "id": 184,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR ISUZU FOTON 2.0",
+    "codigo": "ST-138",
+    "numero_oem": "S24-03B",
+    "imagen": "https://i.ibb.co/8DgwTK3T/180-ARRANCADOR-ISUZU-FOTON-2-0.png"
+  },
+  {
+    "id": 185,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI ELANTRA",
+    "codigo": "ST-141",
+    "numero_oem": "36100-21510",
+    "imagen": "https://i.ibb.co/cKT6krp7/183-ARRANCADOR-HYUNDAI-ELANTRA.png"
+  },
+  {
+    "id": 186,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KUBOTA C/TOYOTA",
+    "codigo": "ST-144",
+    "numero_oem": "228000-540",
+    "imagen": "https://i.ibb.co/jk29m9jy/184-ARRANCADOR-KUBOTA-C-TOYOTA.png"
+  },
+  {
+    "id": 187,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PERKINS MODERNO",
+    "codigo": "ST-163",
+    "numero_oem": "96208785",
+    "imagen": "https://i.ibb.co/zTQwsSVv/188-ARRANCADOR-PERKINS-MODERNO.png"
+  },
+  {
+    "id": 188,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET CRUZE",
+    "codigo": "ST-166",
+    "numero_oem": "96831615",
+    "imagen": "https://i.ibb.co/LdQ6jKx7/187-ARRANCADOR-CHEVROLET-CRUZE.png"
+  },
+  {
+    "id": 189,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR SUZUKI CHINO",
+    "codigo": "ST-148",
+    "numero_oem": "31100-85020G",
+    "imagen": "https://i.ibb.co/WNDm3SKQ/185-ARRANCADOR-SUZUKI-CHINO.png"
+  },
+  {
+    "id": 190,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 4A",
+    "codigo": "ST-151",
+    "numero_oem": "28100-16041",
+    "imagen": "https://i.ibb.co/99vKg1pz/186-ARRANCADOR-TOYOTA-4-A.png"
+  },
+  {
+    "id": 191,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSA SR18/SR20",
+    "codigo": "ST-167",
+    "numero_oem": "23300-63J00",
+    "imagen": "https://i.ibb.co/HTPCnw0K/189-ARRANCADOR-NISSA-SR18-SR20.png"
+  },
+  {
+    "id": 192,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHERY",
+    "codigo": "ST-169",
+    "numero_oem": "S21-3706100",
+    "imagen": "https://i.ibb.co/YB9p27kr/190-ARRANCADOR-CHERY.png"
+  },
+  {
+    "id": 193,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DAKAR/L200",
+    "codigo": "ST-188",
+    "numero_oem": "M2TB7971",
+    "imagen": "https://i.ibb.co/Dfn0j6gT/194-ARRANCADOR-DAKAR-L200.png"
+  },
+  {
+    "id": 194,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MIT 4M50/4M51",
+    "codigo": "ST-186",
+    "numero_oem": "M008T85271",
+    "imagen": "https://i.ibb.co/HTwS5fkd/193-ARRANCADOR-MIT-4-M50-4-M51.png"
+  },
+  {
+    "id": 195,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DELCO 28MT",
+    "codigo": "ST-171",
+    "numero_oem": "10479634",
+    "imagen": "https://i.ibb.co/S4ZRMjJb/191-ARRANCADOR-DELCO-28-MT.png"
+  },
+  {
+    "id": 196,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN ED33",
+    "codigo": "ST-171",
+    "numero_oem": "23300-T9005",
+    "imagen": "https://i.ibb.co/1tytFLBH/192-ARRANCADOR-NISSAN-ED33.png"
+  },
+  {
+    "id": 197,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 2C /SUPER",
+    "codigo": "ST-189",
+    "numero_oem": "228000-3640",
+    "imagen": "https://i.ibb.co/FL3dnfTt/195-ARRANCADOR-TOYOTA-2-C-SUPER.png"
+  },
+  {
+    "id": 198,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR 2C C/CHICO",
+    "codigo": "ST-190",
+    "numero_oem": "S21-3706100",
+    "imagen": "https://i.ibb.co/pjRypJBp/196-ARRANCADOR-2-C-C-CHICO.png"
+  },
+  {
+    "id": 199,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHERY/LIFAN",
+    "codigo": "ST-192",
+    "numero_oem": "107-22",
+    "imagen": "https://i.ibb.co/wZhqr7Ts/200-ARRANCADOR-CHERY-LIFAN.png"
+  },
+  {
+    "id": 200,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR JAC CLASS",
+    "codigo": "ST-195",
+    "numero_oem": "M0T31671",
+    "imagen": "https://i.ibb.co/s9gfY8rZ/199-ARRANCADOR-JAC-CLASS.png"
+  },
+  {
+    "id": 201,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR SUZUKI APV",
+    "codigo": "ST-191",
+    "numero_oem": "31100-61J00",
+    "imagen": "https://i.ibb.co/fdfkPwH7/197-ARRANCADOR-SUZUKI-APV.png"
+  },
+  {
+    "id": 202,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHERY QQ",
+    "codigo": "ST-193",
+    "numero_oem": "( S11 ) 3708110GA",
+    "imagen": "https://i.ibb.co/fdBxsXjK/198-ARRANCADOR-CHERY-QQ.png"
+  },
+  {
+    "id": 203,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PERKINS BOSCH",
+    "codigo": "ST-200",
+    "numero_oem": "1367076",
+    "imagen": "https://i.ibb.co/1YW30ryB/201-ARRANCADOR-PERKINS-BOSCH.png"
+  },
+  {
+    "id": 204,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA RIO 1.2",
+    "codigo": "ST-202",
+    "numero_oem": "36100-2B100",
+    "imagen": "https://i.ibb.co/01gc8TG/202-ARRANCADOR-KIA-RIO-1-2.png"
+  },
+  {
+    "id": 205,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR PERKINS PIL",
+    "codigo": "ST-223",
+    "numero_oem": "17649",
+    "imagen": "https://i.ibb.co/rG6nXsQh/206-ARRANCADOR-PERKINS-PIL.png"
+  },
+  {
+    "id": 206,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR 2NZ/1NZ MOD",
+    "codigo": "ST-213",
+    "numero_oem": "M0T31671",
+    "imagen": "https://i.ibb.co/gb419mwL/205-ARRANCADOR-2-NZ-1-NZ-MOD.png"
+  },
+  {
+    "id": 207,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VW BORA",
+    "codigo": "ST-203",
+    "numero_oem": "5902129148814",
+    "imagen": "https://i.ibb.co/4gTFJvmz/203-ARRANCADOR-VW-BORA.png"
+  },
+  {
+    "id": 208,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA PICANTO/I10",
+    "codigo": "ST-212",
+    "numero_oem": "3610003101",
+    "imagen": "https://i.ibb.co/qLLDM9c4/204-ARRANCADOR-KIA-PICANTO-I10.png"
+  },
+  {
+    "id": 209,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN VERSA / QASHQA",
+    "codigo": "ST-225",
+    "numero_oem": "23300-EN200",
+    "imagen": "https://i.ibb.co/pBQBTVQy/207-ARRANCADOR-NISSAN-VERSA-QASHQA.png"
+  },
+  {
+    "id": 210,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA 2TR",
+    "codigo": "ST-233",
+    "numero_oem": "28100-75190",
+    "imagen": "https://i.ibb.co/7d5Dmxm3/208-ARRANCADOR-TOYOTA-2-TR.png"
+  },
+  {
+    "id": 211,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR YUEJIN MAQUINA",
+    "codigo": "ST-86",
+    "numero_oem": "2410",
+    "imagen": "https://i.ibb.co/3y9kKSbj/212-ARRANCADOR-YUEJIN-MAQUINA.png"
+  },
+  {
+    "id": 212,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR JAC REC INCA POWER",
+    "codigo": "ST-89",
+    "numero_oem": "QDJ2508L",
+    "imagen": "https://i.ibb.co/V0vMPD9F/214-ARRANCADOR-JAC-REC-INCA-POWER.png"
+  },
+  {
+    "id": 213,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DELCO 28MT",
+    "codigo": "ST-252",
+    "numero_oem": "S1332S",
+    "imagen": "https://i.ibb.co/67jy6FgY/211-ARRANCADOR-DELCO-28-MT.png"
+  },
+  {
+    "id": 214,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN NP300",
+    "codigo": "ST-239",
+    "numero_oem": null,
+    "imagen": "https://i.ibb.co/d0WkgNmW/209-ARRANCADOR-NISSAN-NP300.png"
+  },
+  {
+    "id": 215,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MG",
+    "codigo": "ST-240",
+    "numero_oem": "147-24",
+    "imagen": "https://i.ibb.co/Z1FM5DzV/210-ARRANCADOR-MG.png"
+  },
+  {
+    "id": 216,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR JAC INCA POWER COP",
+    "codigo": "ST-88",
+    "numero_oem": "MX2-00-00",
+    "imagen": "https://i.ibb.co/DfgKVQbJ/213-ARRANCADOR-JAC-INCA-POWER-COP.png"
+  },
+  {
+    "id": 217,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KA24 MOD 2.10",
+    "codigo": "ST-86",
+    "numero_oem": "M0T87381ZC",
+    "imagen": "https://i.ibb.co/Y4rbXsdB/218-ARRANCADOR-KA24-MOD-2-10.png"
+  },
+  {
+    "id": 218,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MIT OULANDER /JEEP",
+    "codigo": null,
+    "numero_oem": "M0T32071ZC",
+    "imagen": "https://i.ibb.co/3m4JrnMK/220-ARRANCADOR-MIT-OULANDER-JEEP.png"
+  },
+  {
+    "id": 219,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR Z24",
+    "codigo": "ST-296",
+    "numero_oem": "1156",
+    "imagen": "https://i.ibb.co/KjDWJh9N/217-ARRANCADOR-Z24.png"
+  },
+  {
+    "id": 220,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN NAVARA MOD",
+    "codigo": "ST-276",
+    "numero_oem": "M8T76072",
+    "imagen": "https://i.ibb.co/zHsc9L2p/215-ARRANCADOR-NISSAN-NAVARA-MOD.png"
+  },
+  {
+    "id": 221,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VOLVO FM",
+    "codigo": "ST-280",
+    "numero_oem": "584758869",
+    "imagen": "https://i.ibb.co/gLSfVqfj/216-ARRANCADOR-VOLVO-FM.png"
+  },
+  {
+    "id": 222,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NAVARA YD25",
+    "codigo": "ST-314",
+    "numero_oem": "23300-VK500",
+    "imagen": "https://i.ibb.co/xKLnZV5W/219-ARRANCADOR-NAVARA-YD25.png"
+  },
+  {
+    "id": 223,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MAZDA 3",
+    "codigo": null,
+    "numero_oem": "M000T91381",
+    "imagen": "https://i.ibb.co/r29SW1wj/224-ARRANCADOR-MAZDA-3.png"
+  },
+  {
+    "id": 224,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA SOLUTO",
+    "codigo": null,
+    "numero_oem": "36100-03761",
+    "imagen": "https://i.ibb.co/v0K4Xf3/226-ARRANCADOR-KIA-SOLUTO.png"
+  },
+  {
+    "id": 225,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KUBOTA/5R",
+    "codigo": null,
+    "numero_oem": "24070-16081",
+    "imagen": "https://i.ibb.co/zWjW5Y4m/223-ARRANCADOR-KUBOTA-5-R.png"
+  },
+  {
+    "id": 226,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET LUV",
+    "codigo": null,
+    "numero_oem": "128000-1900",
+    "imagen": "https://i.ibb.co/5tfqz96/221-ARRANCADOR-CHEVROLET-LUV.png"
+  },
+  {
+    "id": 227,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KUBOTA ND",
+    "codigo": null,
+    "numero_oem": "16612-63011",
+    "imagen": "https://i.ibb.co/VYVS5GkZ/222-ARRANCADOR-KUBOTA-ND.png"
+  },
+  {
+    "id": 228,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR RENAULT KANGOO",
+    "codigo": null,
+    "numero_oem": "0001106023",
+    "imagen": "https://i.ibb.co/21dRssWj/225-ARRANCADOR-RENAULT-KANGOO.png"
+  },
+  {
+    "id": 229,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MIT FUSO MODERNO",
+    "codigo": "BTS6502",
+    "numero_oem": "M8T60071",
+    "imagen": "https://i.ibb.co/WJQ7Rh7/230-ARRANCADOR-MIT-FUSO-MODERNO.png"
+  },
+  {
+    "id": 230,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA ETIOS 1.3 1.5",
+    "codigo": "BTA6407",
+    "numero_oem": "281000Y220",
+    "imagen": "https://i.ibb.co/20khGJys/232-ARRANCADOR-TOYOTA-ETIOS-1-3-1-5.png"
+  },
+  {
+    "id": 231,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET PRISMA COBAL",
+    "codigo": "BTS9166",
+    "numero_oem": "2280001350",
+    "imagen": "https://i.ibb.co/fYKwcn09/229-ARRANCADOR-CHEVROLET-PRISMA-COBAL.png"
+  },
+  {
+    "id": 232,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI SONATAT/C",
+    "codigo": null,
+    "numero_oem": "M-1007-37",
+    "imagen": "https://i.ibb.co/vxWvvJkM/227-ARRANCADOR-HYUNDAI-SONATAT-C.png"
+  },
+  {
+    "id": 233,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HONDA W-RV",
+    "codigo": null,
+    "numero_oem": "5486352",
+    "imagen": "https://i.ibb.co/kg8wpHR8/228-ARRANCADOR-HONDA-W-RV.png"
+  },
+  {
+    "id": 234,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR RENAULT MASTER III",
+    "codigo": "BTS3061",
+    "numero_oem": "233002654R",
+    "imagen": "https://i.ibb.co/svqw0R7z/231-ARRANCADOR-RENAULT-MASTER-III.png"
+  },
+  {
+    "id": 235,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR FIAT FIORINO",
+    "codigo": "BTS4150",
+    "numero_oem": "F000CD0001",
+    "imagen": "https://i.ibb.co/0jvvZZ23/236-ARRANCADOR-FIAT-FIORINO.png"
+  },
+  {
+    "id": 236,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR TOYOTA COROLLA 2NZ/1NZ",
+    "codigo": "BTS4704",
+    "numero_oem": "F000C60300",
+    "imagen": "https://i.ibb.co/7tdHtgT7/235-ARRANCADOR-TOYOTA-COROLLA-2-NZ-1-NZ.png"
+  },
+  {
+    "id": 237,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VOLKSWAGEN AMAROK",
+    "codigo": "BTS3093",
+    "numero_oem": "0403131617",
+    "imagen": "https://i.ibb.co/ynwT6SNL/234-ARRANCADOR-VOLKSWAGEN-AMAROK.png"
+  },
+  {
+    "id": 238,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI PORTER",
+    "codigo": "QDJ1368B",
+    "numero_oem": "16853",
+    "imagen": "https://i.ibb.co/Kzh6b2tL/238-ARRANCADOR-HYUNDAI-PORTER.png"
+  },
+  {
+    "id": 239,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CHEVROLET PRISMA COBALT",
+    "codigo": "BTS0818",
+    "numero_oem": "201000Y220",
+    "imagen": "https://i.ibb.co/GvvHT0FH/233-ARRANCADOR-CHEVROLET-PRISMA-COBALT.png"
+  },
+  {
+    "id": 240,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR RENAULT SANDERO LOGAN/KWID",
+    "codigo": "BTS3061",
+    "numero_oem": "233006904R",
+    "imagen": "https://i.ibb.co/MDLZtgD9/237-ARRANCADOR-RENAULT-SANDERO-LOGAN-KWID.png"
+  },
+  {
+    "id": 241,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR ISKRA PIL",
+    "codigo": "BTS4150",
+    "numero_oem": "IS1201",
+    "imagen": "https://i.ibb.co/spQHRvHQ/242-ARRANCADOR-ISKRA-PIL.png"
+  },
+  {
+    "id": 242,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR ISKRA COP",
+    "codigo": "18941NK",
+    "numero_oem": "IS1195",
+    "imagen": "https://i.ibb.co/ZRmbPrYG/241-ARRANCADOR-ISKRA-COP.png"
+  },
+  {
+    "id": 243,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR ISUZU 4HF1 S/S",
+    "codigo": "QDJ2410Y",
+    "numero_oem": "M008T85372",
+    "imagen": "https://i.ibb.co/jvLpGrjF/240-ARRANCADOR-ISUZU-4-HF1-S-S.png"
+  },
+  {
+    "id": 244,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VOLVO SISTEMA MIT",
+    "codigo": "M008T62671",
+    "numero_oem": "M8T62671",
+    "imagen": "https://i.ibb.co/kg7wgLRY/244-ARRANCADOR-VOLVO-SISTEMA-MIT.png"
+  },
+  {
+    "id": 245,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR MITSUBISHI FUSO/ANT",
+    "codigo": "QDJ275H",
+    "numero_oem": "18242",
+    "imagen": "https://i.ibb.co/sdx7bPr2/239-ARRANCADOR-MITSUBISHI-FUSO-ANT.png"
+  },
+  {
+    "id": 246,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CAT SIS MITSUBISHI",
+    "codigo": "BTS3061",
+    "numero_oem": "M8T60872",
+    "imagen": "https://i.ibb.co/jPPVTR17/243-ARRANCADOR-CAT-SIS-MITSUBISHI.png"
+  },
+  {
+    "id": 247,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR DELCO 29MT",
+    "codigo": "29MT2001",
+    "numero_oem": "8200297",
+    "imagen": "https://i.ibb.co/rK6RnbTZ/247-ARRANCADOR-DELCO-29-MT.png"
+  },
+  {
+    "id": 248,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CAT NIPPON DENSO",
+    "codigo": "QD-18535N",
+    "numero_oem": "2-2338-ND",
+    "imagen": "https://i.ibb.co/Fq6gppXk/246-ARRANCADOR-CAT-NIPPON-DENSO.png"
+  },
+  {
+    "id": 249,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR VOLVO PENTE KB",
+    "codigo": "BTS0216",
+    "numero_oem": "0001416009",
+    "imagen": "https://i.ibb.co/XxcNPZ05/249-ARRANCADOR-VOLVO-PENTE-KB.png"
+  },
+  {
+    "id": 250,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR NISSAN FD6 SIS DENSO",
+    "codigo": "23300-95009",
+    "numero_oem": "23300-95009",
+    "imagen": "https://i.ibb.co/mFvr3zmv/245-ARRANCADOR-NISSAN-FD6-SIS-DENSO.png"
+  },
+  {
+    "id": 251,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR CAT SIS MITSUBISHI",
+    "codigo": "M93R3025SE",
+    "numero_oem": "M93R3025SE",
+    "imagen": "https://i.ibb.co/pjJF22Xc/248-ARRANCADOR-CAT-SIS-MITSUBISHI.png"
+  },
+  {
+    "id": 252,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI SANTA FE/TUCSON",
+    "codigo": null,
+    "numero_oem": "36100-2G200",
+    "imagen": "https://i.ibb.co/pjtn6gRz/253-ARRANCADOR-HYUNDAI-SANTA-FE-TUCSON.png"
+  },
+  {
+    "id": 253,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR L200/DAKAR",
+    "codigo": "29MT2001",
+    "numero_oem": "M2T84171",
+    "imagen": "https://i.ibb.co/TDY2X3Tk/252-ARRANCADOR-L200-DAKAR.png"
+  },
+  {
+    "id": 254,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR H1 ANT",
+    "codigo": null,
+    "numero_oem": "36100-42350",
+    "imagen": "https://i.ibb.co/Lzg0mXg3/251-ARRANCADOR-H1-ANT.png"
+  },
+  {
+    "id": 255,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA RIO",
+    "codigo": null,
+    "numero_oem": "36100-03602",
+    "imagen": "https://i.ibb.co/vCrWndJj/255-ARRANCADOR-KIA-RIO.png"
+  },
+  {
+    "id": 256,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR H1 MOD",
+    "codigo": null,
+    "numero_oem": "361004A100",
+    "imagen": "https://i.ibb.co/j9xjZTmQ/250-ARRANCADOR-H1-MOD.png"
+  },
+  {
+    "id": 257,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR OULANDER MIT/JEEP",
+    "codigo": null,
+    "numero_oem": "M000TC0271",
+    "imagen": "https://i.ibb.co/6dNk6cM/254-ARRANCADOR-OULANDER-MIT-JEEP.png"
+  },
+  {
+    "id": 258,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR H1 MOD",
+    "codigo": null,
+    "numero_oem": "36100-4C101",
+    "imagen": "https://i.ibb.co/gZXH4tzV/259-ARRANCADOR-H1-MOD.png"
+  },
+  {
+    "id": 259,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI ELANTRA 2.0 21-22",
+    "codigo": null,
+    "numero_oem": "36100-2J100",
+    "imagen": "https://i.ibb.co/VWQsYqND/258-ARRANCADOR-HYUNDAI-ELANTRA-2-0-21-22.png"
+  },
+  {
+    "id": 260,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR HYUNDAI MOD SIS DELCO",
+    "codigo": null,
+    "numero_oem": "36100-04910",
+    "imagen": "https://i.ibb.co/PscVTrnW/257-ARRANCADOR-HYUNDAI-MOD-SIS-DELCO.png"
+  },
+  {
+    "id": 261,
+    "categoria": "Arrancador",
+    "nombre_producto": "ARRANCADOR KIA RIO",
+    "codigo": null,
+    "numero_oem": "36100-2B804",
+    "imagen": "https://i.ibb.co/ZRNngngB/256-ARRANCADOR-KIA-RIO.png"
+  }
+]
