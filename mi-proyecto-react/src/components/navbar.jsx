@@ -3,8 +3,14 @@ import { CartWidget } from "./CartWidget"
 export function Navbar(){
     return(
         <nav>
-            <div><h1>Autopad</h1>
-            <ul>
+            <div>
+            <ul style={{
+                display: 'flex',
+      flexWrap: 'wrap',
+      gap: '20px',
+      justifyContent: 'flex-end',
+      padding: '20px', listStyle: 'none'
+            }}>
                 <li>Productos</li>
                 <li>Nosotros</li>
                 <li>Contacto</li>
